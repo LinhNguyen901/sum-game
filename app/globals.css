@@ -1,85 +1,94 @@
-@import "tailwindcss";
-@import "tw-animate-css";
+@import 'tailwindcss';
+@import 'tw-animate-css';
 
 @custom-variant dark (&:is(.dark *));
 
+/* ==========================
+   LIGHT MODE COLORS
+========================== */
 :root {
-  /* Updated dark navy theme matching reference */
-  --background: oklch(0.14 0.02 250);
-  --foreground: oklch(0.95 0 0);
-  --card: oklch(0.18 0.025 250);
-  --card-foreground: oklch(0.95 0 0);
-  --popover: oklch(0.18 0.025 250);
-  --popover-foreground: oklch(0.95 0 0);
-  --primary: oklch(0.85 0.18 85);
-  --primary-foreground: oklch(0.15 0.02 250);
-  --secondary: oklch(0.22 0.025 250);
-  --secondary-foreground: oklch(0.95 0 0);
-  --muted: oklch(0.25 0.02 250);
-  --muted-foreground: oklch(0.6 0.01 250);
-  --accent: oklch(0.75 0.15 195);
-  --accent-foreground: oklch(0.15 0.02 250);
-  --destructive: oklch(0.5 0.18 15);
-  --destructive-foreground: oklch(0.95 0 0);
-  --border: oklch(0.28 0.025 250);
-  --input: oklch(0.2 0.025 250);
-  --ring: oklch(0.75 0.15 195);
-  --success: oklch(0.6 0.18 155);
-  --success-foreground: oklch(0.95 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
+  /* Harmonized, modern palette (light) */
+  --background: hsl(210 60% 98%); /* airy sky */
+  --foreground: hsl(222 10% 15%); /* deep navy text */
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(222 10% 18%);
+  --popover: hsl(210 96% 99%);
+  --popover-foreground: hsl(222 12% 16%);
+  --primary: hsl(192 88% 46%); /* calm teal / cyan */
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(66, 86%, 53%); /* soft lavender */
+  --secondary-foreground: hsl(222 10% 18%);
+  --muted: hsl(210 16% 96%); /* subtle surfaces */
+  --muted-foreground: hsl(214 12% 55%);
+  --accent: hsl(25 85% 58%); /* vibrant coral-orange */
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(354 80% 55%); /* clean alert red */
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(215 12% 90%);
+  --input: hsl(210 12% 96%);
+  --ring: hsl(192 88% 56%);
+  --success: hsl(155, 60%, 60%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --chart-1: hsl(41, 64%, 65%);
+  --chart-2: hsl(185, 60%, 60%);
+  --chart-3: hsl(227, 40%, 60%);
+  --chart-4: hsl(84, 83%, 83%);
+  --chart-5: hsl(70, 77%, 77%);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --sidebar: hsl(0, 0%, 98%);
+  --sidebar-foreground: hsl(0, 0%, 15%);
+  --sidebar-primary: hsl(0, 0%, 20%);
+  --sidebar-primary-foreground: hsl(0, 0%, 98%);
+  --sidebar-accent: hsl(0, 0%, 97%);
+  --sidebar-accent-foreground: hsl(0, 0%, 20%);
+  --sidebar-border: hsl(0, 0%, 92%);
+  --sidebar-ring: hsl(0, 0%, 71%);
 }
 
+/* ==========================
+   DARK MODE COLORS
+========================== */
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --background: hsl(210, 30%, 12%);
+  --foreground: hsl(210, 15%, 95%);
+  --card: hsl(210, 30%, 16%);
+  --card-foreground: hsl(210, 15%, 95%);
+  --popover: hsl(210, 30%, 16%);
+  --popover-foreground: hsl(210, 15%, 95%);
+  --primary: hsl(192 88% 55%); /* keep primary bright for contrast on dark */
+  --primary-foreground: hsl(222 8% 12%);
+  --secondary: hsl(265 62% 46%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(210, 30%, 20%);
+  --muted-foreground: hsl(210, 15%, 70%);
+  --accent: hsl(25 85% 56%);
+  --accent-foreground: hsl(0 0% 98%);
+  --destructive: hsl(0, 70%, 50%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(222 22% 22%);
+  --input: hsl(210, 30%, 20%);
+  --ring: hsl(197, 90%, 54%);
+  --chart-1: hsl(264, 49%, 49%);
+  --chart-2: hsl(162, 70%, 70%);
+  --chart-3: hsl(70, 77%, 77%);
+  --chart-4: hsl(304, 63%, 63%);
+  --chart-5: hsl(16, 65%, 65%);
+  --sidebar: hsl(210, 30%, 20%);
+  --sidebar-foreground: hsl(210, 15%, 95%);
+  --sidebar-primary: hsl(262 48% 48%);
+  --sidebar-primary-foreground: hsl(0, 0%, 98%);
+  --sidebar-accent: hsl(210, 30%, 27%);
+  --sidebar-accent-foreground: hsl(210, 15%, 95%);
+  --sidebar-border: hsl(210, 30%, 35%);
+  --sidebar-ring: hsl(197, 90%, 54%);
 }
 
+/* ==========================
+   FONTS & THEME VARS
+========================== */
 @theme inline {
-  --font-sans: "Geist", "Geist Fallback";
-  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -120,6 +129,9 @@
   --color-success-foreground: var(--success-foreground);
 }
 
+/* ==========================
+   BASE STYLES
+========================== */
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -129,7 +141,9 @@
   }
 }
 
-/* Enhanced animations */
+/* ==========================
+   ANIMATIONS
+========================== */
 @keyframes shake {
   0%,
   100% {
@@ -149,7 +163,6 @@
     transform: translateX(8px);
   }
 }
-
 @keyframes bounce-in {
   0% {
     transform: scale(0.3);
@@ -166,17 +179,15 @@
     opacity: 1;
   }
 }
-
 @keyframes pulse-success {
   0%,
   100% {
-    box-shadow: 0 0 0 0 oklch(0.6 0.18 155 / 0.6);
+    box-shadow: 0 0 0 0 var(--success) / 0.6;
   }
   50% {
-    box-shadow: 0 0 30px 10px oklch(0.6 0.18 155 / 0);
+    box-shadow: 0 0 30px 10px var(--success) / 0;
   }
 }
-
 @keyframes score-pop {
   0% {
     transform: scale(1);
@@ -188,7 +199,6 @@
     transform: scale(1);
   }
 }
-
 @keyframes glow-pulse {
   0%,
   100% {
@@ -198,7 +208,6 @@
     filter: drop-shadow(0 0 20px currentColor);
   }
 }
-
 @keyframes float {
   0%,
   100% {
@@ -208,7 +217,6 @@
     transform: translateY(-10px);
   }
 }
-
 @keyframes confetti-fall {
   0% {
     transform: translateY(-100vh) rotate(0deg);
@@ -219,7 +227,6 @@
     opacity: 0;
   }
 }
-
 @keyframes number-glow {
   0%,
   100% {
@@ -229,7 +236,6 @@
     text-shadow: 0 0 20px currentColor, 0 0 40px currentColor, 0 0 60px currentColor;
   }
 }
-
 @keyframes slide-up {
   0% {
     transform: translateY(20px);
@@ -240,18 +246,15 @@
     opacity: 1;
   }
 }
-
 @keyframes progress-glow {
   0%,
   100% {
-    box-shadow: 0 0 5px oklch(0.75 0.15 195), 0 0 10px oklch(0.75 0.15 195);
+    box-shadow: 0 0 5px var(--accent), 0 0 10px var(--accent);
   }
   50% {
-    box-shadow: 0 0 10px oklch(0.75 0.15 195), 0 0 20px oklch(0.75 0.15 195), 0 0 30px oklch(0.75 0.15 195);
+    box-shadow: 0 0 10px var(--accent), 0 0 20px var(--accent), 0 0 30px var(--accent);
   }
 }
-
-/* Added new animations for bouncing cat and wrong flash */
 @keyframes bounce-cat {
   0%,
   100% {
@@ -267,7 +270,6 @@
     transform: translateY(-15px) rotate(3deg);
   }
 }
-
 @keyframes fade-in {
   0% {
     opacity: 0;
@@ -276,7 +278,6 @@
     opacity: 1;
   }
 }
-
 @keyframes wrong-flash {
   0%,
   100% {
@@ -285,11 +286,10 @@
   }
   25%,
   75% {
-    background-color: oklch(0.3 0.15 15);
-    border-color: oklch(0.5 0.18 15);
+    background-color: var(--destructive);
+    border-color: var(--destructive);
   }
 }
-
 @keyframes btn-ripple {
   0% {
     transform: scale(0);
@@ -300,21 +300,17 @@
     opacity: 0;
   }
 }
-
-/* Added game title animation with shadow pulse effect */
 @keyframes title-shadow {
   0%,
   100% {
-    text-shadow: 0 0 10px oklch(0.75 0.15 195), 0 0 20px oklch(0.75 0.15 195), 0 0 30px oklch(0.85 0.18 85), 0 4px 8px
-      rgba(0, 0, 0, 0.5);
+    text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary), 0 0 30px var(--accent),
+      0 4px 8px rgba(0, 0, 0, 0.5);
   }
   50% {
-    text-shadow: 0 0 20px oklch(0.75 0.15 195), 0 0 40px oklch(0.75 0.15 195), 0 0 60px oklch(0.85 0.18 85), 0 0 80px
-      oklch(0.6 0.18 155), 0 6px 12px rgba(0, 0, 0, 0.6);
+    text-shadow: 0 0 20px var(--primary), 0 0 40px var(--primary), 0 0 60px var(--accent),
+      0 0 80px var(--success), 0 6px 12px rgba(0, 0, 0, 0.6);
   }
 }
-
-/* Added base number bounce animation */
 @keyframes base-bounce {
   0%,
   100% {
@@ -358,108 +354,86 @@
 .animate-progress-glow {
   animation: progress-glow 1s ease-in-out infinite;
 }
-
 .animate-bounce-cat {
   animation: bounce-cat 1s ease-in-out infinite;
 }
-
 .animate-fade-in {
   animation: fade-in 0.3s ease-out;
 }
-
 .animate-wrong-flash {
   animation: wrong-flash 0.5s ease-in-out;
 }
-
 .game-title {
-  color: oklch(0.85 0.18 85);
+  color: var(--accent);
   animation: title-shadow 2s ease-in-out infinite, float 3s ease-in-out infinite;
   letter-spacing: 0.1em;
 }
-
 .animate-base-bounce {
   animation: base-bounce 0.6s ease-out;
 }
-
-/* Stylized number styles */
 .stylized-number {
   font-weight: 900;
   font-style: italic;
-  text-shadow: 2px 2px 0 oklch(0.3 0.02 250), 4px 4px 0 oklch(0.2 0.02 250), 0 0 10px currentColor;
+  text-shadow: 2px 2px 0 var(--primary), 4px 4px 0 var(--secondary), 0 0 10px currentColor;
   transform: skewX(-5deg);
 }
-
 .question-mark {
-  color: oklch(0.75 0.15 195);
-  text-shadow: 0 0 15px oklch(0.75 0.15 195), 0 0 30px oklch(0.75 0.15 195);
+  color: var(--primary);
+  text-shadow: 0 0 15px var(--primary), 0 0 30px var(--primary);
 }
-
 .target-number {
-  color: oklch(0.85 0.18 85);
-  text-shadow: 0 0 15px oklch(0.85 0.18 85), 0 0 30px oklch(0.85 0.18 85);
+  color: var(--accent);
+  text-shadow: 0 0 15px var(--accent), 0 0 30px var(--accent);
 }
 
-/* Enhanced numpad button styles with better press effects */
+/* ==========================
+   NUMPAD BUTTON STYLES
+========================== */
 .numpad-btn {
   @apply flex items-center justify-center rounded-xl font-bold text-2xl transition-all duration-150;
-  background: oklch(0.22 0.025 250);
-  border: 1px solid oklch(0.3 0.025 250);
+  background: var(--muted);
+  border: 1px solid var(--border);
   position: relative;
   overflow: hidden;
 }
-
 .numpad-btn::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
   opacity: 0;
   transition: opacity 0.2s;
 }
-
 .numpad-btn:hover {
-  background: oklch(0.28 0.03 250);
-  border-color: oklch(0.4 0.03 250);
+  background: var(--accent);
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
-
 .numpad-btn:hover::after {
   opacity: 1;
 }
-
 .numpad-btn:active {
   transform: translateY(1px) scale(0.95);
-  background: oklch(0.18 0.025 250);
+  background: var(--primary);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
 }
-
 .numpad-delete {
-  background: oklch(0.4 0.15 15);
-  border-color: oklch(0.5 0.15 15);
+  background: var(--destructive);
+  border-color: var(--destructive);
 }
-
 .numpad-delete:hover {
-  background: oklch(0.5 0.18 15);
-  border-color: oklch(0.6 0.15 15);
-  box-shadow: 0 4px 12px oklch(0.4 0.15 15 / 0.4);
+  background: hsl(0, 70%, 50%);
 }
-
 .numpad-delete:active {
-  background: oklch(0.35 0.15 15);
+  background: hsl(0, 70%, 40%);
 }
-
 .numpad-enter {
-  background: oklch(0.45 0.15 155);
-  border-color: oklch(0.55 0.15 155);
+  background: var(--success);
+  border-color: var(--success);
 }
-
 .numpad-enter:hover {
-  background: oklch(0.55 0.18 155);
-  border-color: oklch(0.65 0.15 155);
-  box-shadow: 0 4px 12px oklch(0.45 0.15 155 / 0.4);
+  background: hsl(155, 60%, 50%);
 }
-
 .numpad-enter:active {
-  background: oklch(0.4 0.15 155);
+  background: hsl(155, 60%, 45%);
 }

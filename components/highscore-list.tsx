@@ -37,7 +37,7 @@ export function HighscoreList({ highscores, currentPlayer }: HighscoreListProps)
               </span>
               <span className="font-semibold">{entry.name}</span>
             </div>
-            <span className="font-black text-primary text-lg">{entry.score}</span>
+            <span className="font-black text-accent text-lg">{entry.score}</span>
           </div>
         ))}
       </div>
